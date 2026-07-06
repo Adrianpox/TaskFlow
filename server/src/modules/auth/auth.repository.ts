@@ -21,4 +21,12 @@ export class AuthRepository {
       data,
     });
   }
+
+  async findById(id: string) {
+    return prisma.user.findUnique({
+      where: {
+        id,
+      },
+    });
+  }
 }
