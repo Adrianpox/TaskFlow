@@ -7,19 +7,132 @@ datasource db {
 }
 
 model User {
-  id                String   @id @default(cuid())
+  id               String   @id @default(cuid())
 
-  email             String   @unique
+  email            String   @unique
+  passwordHash     String
 
-  passwordHash      String
+  firstName        String
+  lastName         String?
 
-  firstName         String
+  avatarUrl        String?
 
-  lastName          String?
+  members          WorkspaceMember[]
 
-  refreshTokenHash  String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
 
-  createdAt         DateTime @default(now())
+model Workspace {
+  id          String   @id @default(cuid())
 
-  updatedAt         DateTime @updatedAt
+  name        String
+
+  description String?
+
+  members     WorkspaceMember[]
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  projects Project[]
+}
+
+model Project {
+  id String @id @default(cuid())
+
+  workspaceId String
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  name String
+
+  description String?
+
+  color String?
+
+  icon String?
+
+  boards Board[]
+
+  createdAt DateTime @default(now())
+
+  updatedAt DateTime @updatedAt
+}
+
+enum WorkspaceRole {
+  OWNER
+  ADMIN
+  MEMBER
+}
+
+model WorkspaceMember {
+  id String @id @default(cuid())
+
+  workspaceId String
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  role WorkspaceRole @default(MEMBER)
+
+  joinedAt DateTime @default(now())
+
+  @@unique([workspaceId, userId])
+}
+
+model Board {
+  id String @id @default(cuid())
+
+  projectId String
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  name String
+
+  description String?
+
+  position Int @default(0)
+
+  columns Column[]
+
+  createdAt DateTime @default(now())
+
+  updatedAt DateTime @updatedAt
+}
+
+model Column {
+  id String @id @default(cuid())
+
+  boardId String
+
+  board Board @relation(fields: [boardId], references: [id], onDelete: Cascade)
+
+  name String
+
+  position Int @default(0)
+
+  createdAt DateTime @default(now())
+
+  updatedAt DateTime @updatedAt
+
+  tasks Task[]
+}
+
+model Task {
+  id String @id @default(cuid())
+
+  columnId String
+
+  column Column @relation(fields: [columnId], references: [id], onDelete: Cascade)
+
+  title String
+
+  description String?
+
+  position Int @default(0)
+
+  createdAt DateTime @default(now())
+
+  updatedAt DateTime @updatedAt
 }

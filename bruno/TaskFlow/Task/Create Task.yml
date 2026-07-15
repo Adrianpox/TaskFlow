@@ -1,0 +1,29 @@
+info:
+  name: Create Task
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/api/tasks
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQ4Mjc0LCJleHAiOjE3ODM1NDkxNzR9.lt6Q2_mgfLJZyI5qquzj-m8ZzlQAyTq6cr2VPFnQo2s
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "columnId": "cmrclvtzs00022g7k1z3nj4hi",
+        "title": "Не сойти с ума",
+        "description": "Завершить уже этот бэкенд",
+        "position": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

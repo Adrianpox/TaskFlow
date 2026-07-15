@@ -1,0 +1,18 @@
+info:
+  name: Delete Column
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://localhost:3000/api/columns/cmrclrwau00012g7kxughd8vh
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQ2ODQwLCJleHAiOjE3ODM1NDc3NDB9.6Xk2p6ksA-eimwrHDTftbzrSXS6dhjiTF2xXbed1Wjk
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

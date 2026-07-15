@@ -1,0 +1,24 @@
+info:
+  name: Update Project
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: http://localhost:3000/api/projects/cmrb0xw5e0000vo7keorom0zq
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQzMTU1LCJleHAiOjE3ODM1NDQwNTV9.i-fT5UR5dnvxYaLwLQwPLukWgpH2agOwX7nQIj0EO0E
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Name"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,24 @@
+info:
+  name: Update Workspace
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: http://localhost:3000/api/workspaces/cmr9pszz30003ng7k5legwrk2
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzMzcyMDIzLCJleHAiOjE3ODMzNzI5MjN9.ptg3396Yr0XXdNb735xucnmiNovuwJY3tT1sYRLFMlY
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Backend Team"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

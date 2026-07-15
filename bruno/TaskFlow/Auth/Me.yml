@@ -6,6 +6,9 @@ info:
 http:
   method: GET
   url: http://localhost:3000/api/auth/me
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzMzcyMDIzLCJleHAiOjE3ODMzNzI5MjN9.ptg3396Yr0XXdNb735xucnmiNovuwJY3tT1sYRLFMlY
   auth: inherit
 
 settings:

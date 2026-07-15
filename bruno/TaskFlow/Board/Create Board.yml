@@ -1,0 +1,27 @@
+info:
+  name: Create Board
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/api/boards
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQ2ODQwLCJleHAiOjE3ODM1NDc3NDB9.6Xk2p6ksA-eimwrHDTftbzrSXS6dhjiTF2xXbed1Wjk
+  body:
+    type: json
+    data: |-
+      {
+        "projectId": "cmrb0xw5e0000vo7keorom0zq",
+        "name": "Sprint 1",
+        "description": "Основная доска проекта",
+        "position": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

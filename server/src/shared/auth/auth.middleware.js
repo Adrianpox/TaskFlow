@@ -11,7 +11,7 @@ export async function authMiddleware(request, _reply) {
         throw new AppError('Unauthorized', 401);
     }
     try {
-        request.user = jwtService.verify(token);
+        request.auth = jwtService.verify(token);
     }
     catch {
         throw new AppError('Unauthorized', 401);

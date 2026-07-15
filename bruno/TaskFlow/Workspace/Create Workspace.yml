@@ -1,0 +1,25 @@
+info:
+  name: Create Workspace
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/api/workspaces
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNDUxMTY0LCJleHAiOjE3ODM0NTIwNjR9.3PYO-_xpE2bFijMsiInUXVAGOoQspvc0zlDIPKuDqcU
+  body:
+    type: json
+    data: |-
+      {
+        "name": "My Workspace",
+        "description": "Useless workspace"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

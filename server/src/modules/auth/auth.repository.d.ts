@@ -11,7 +11,7 @@ export declare class AuthRepository {
         passwordHash: string;
         firstName: string;
         lastName: string | null;
-        refreshTokenHash: string | null;
+        avatarUrl: string | null;
         createdAt: Date;
         updatedAt: Date;
     } | null>;
@@ -21,7 +21,7 @@ export declare class AuthRepository {
         passwordHash: string;
         firstName: string;
         lastName: string | null;
-        refreshTokenHash: string | null;
+        avatarUrl: string | null;
         createdAt: Date;
         updatedAt: Date;
     }>;
@@ -31,7 +31,7 @@ export declare class AuthRepository {
         passwordHash: string;
         firstName: string;
         lastName: string | null;
-        refreshTokenHash: string | null;
+        avatarUrl: string | null;
         createdAt: Date;
         updatedAt: Date;
     } | null>;

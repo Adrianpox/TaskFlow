@@ -1,0 +1,24 @@
+info:
+  name: Delete Project
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: http://localhost:3000/api/projects/cmrb0xw5e0000vo7keorom0zq
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQzMzAyLCJleHAiOjE3ODM1NDQyMDJ9.SjVbQ4XTlxigUuF5pXQBfLtywn3JDyHYRh0RFB4nXLA
+  body:
+    type: json
+    data: |-
+      {
+        "message": "Project deleted"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

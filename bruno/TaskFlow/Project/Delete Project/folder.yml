@@ -1,0 +1,7 @@
+info:
+  name: Delete Project
+  type: folder
+  seq: 5
+
+request:
+  auth: inherit

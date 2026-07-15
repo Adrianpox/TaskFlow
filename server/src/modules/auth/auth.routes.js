@@ -1,5 +1,5 @@
-import { AuthController } from './auth.controller.js';
 import { authMiddleware } from '../../shared/auth/auth.middleware.js';
+import { AuthController } from './auth.controller.js';
 export async function authRoutes(app) {
     const controller = new AuthController();
     app.post('/register', async (request) => {

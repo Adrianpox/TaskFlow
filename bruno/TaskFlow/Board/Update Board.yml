@@ -1,0 +1,24 @@
+info:
+  name: Update Board
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: http://localhost:3000/api/boards/cmrck3tsk0000sg7kou14mzxj
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQ1NDg0LCJleHAiOjE3ODM1NDYzODR9.FujpCh7O4x0ZXT1N2MnSNqH2wA2Y2Jr91hoB0eezkyI
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Sprint 2"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

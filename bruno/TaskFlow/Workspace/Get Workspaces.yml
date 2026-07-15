@@ -1,0 +1,22 @@
+info:
+  name: Get Workspaces
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: http://localhost:3000/api/workspaces
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNDUxMTY0LCJleHAiOjE3ODM0NTIwNjR9.3PYO-_xpE2bFijMsiInUXVAGOoQspvc0zlDIPKuDqcU
+  params:
+    - name: ""
+      value: ""
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

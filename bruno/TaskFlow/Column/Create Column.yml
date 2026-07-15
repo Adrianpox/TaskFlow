@@ -1,0 +1,26 @@
+info:
+  name: Create Column
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/api/columns
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXI5cG1keGkwMDAwbmc3azc0cHNlbHAyIiwiZW1haWwiOiJuZXdUZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzgzNTQ2ODQwLCJleHAiOjE3ODM1NDc3NDB9.6Xk2p6ksA-eimwrHDTftbzrSXS6dhjiTF2xXbed1Wjk
+  body:
+    type: json
+    data: |-
+      {
+        "boardId": "cmrclrkh700002g7k0gu292f6",
+        "name": "MyColumn",
+        "position": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
